@@ -1,0 +1,16 @@
+{
+  "catalog_entries": [
+    "mobile-native"
+  ],
+  "skill_name": "mobile-native",
+  "repository": "https://github.com/emilkowalski/skills",
+  "commit": "c8a79627b59d72d764d6ab6f2c87c09a48169833",
+  "original_path": "skills/mobile-native",
+  "changes": [
+    "Added LICENSE.upstream copied from source repository root."
+  ],
+  "dependencies": [],
+  "compatibility_notes": [
+    "Mentions animate-expo as an optional alternative skill, which is not among the catalog entries."
+  ]
+}

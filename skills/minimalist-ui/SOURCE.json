@@ -1,0 +1,16 @@
+{
+  "catalog_entries": [
+    "minimalist-skill"
+  ],
+  "skill_name": "minimalist-ui",
+  "repository": "https://github.com/Leonxlnx/taste-skill-classics",
+  "commit": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305",
+  "original_path": "skills/minimalist-skill",
+  "changes": [
+    "Added LICENSE.upstream copied from source repository root."
+  ],
+  "dependencies": [],
+  "compatibility_notes": [
+    "Upstream sets disable-model-invocation: true; invoke explicitly with /minimalist-ui."
+  ]
+}

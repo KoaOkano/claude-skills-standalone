@@ -1,0 +1,17 @@
+{
+  "catalog_entries": [
+    "build-awwwards-quality-sites"
+  ],
+  "skill_name": "build-awwwards-quality-sites",
+  "repository": "https://github.com/MengTo/Skills",
+  "commit": "1de14e21b2ba8937c0f7f6ddca581cf7cd9d94af",
+  "original_path": "agent-skills/web-design/build-awwwards-quality-sites",
+  "changes": [
+    "Added LICENSE.upstream copied from source repository root."
+  ],
+  "dependencies": [],
+  "compatibility_notes": [
+    "Asks the agent to choose another installed web-design skill; emil-design-eng, design-taste-frontend and minimalist-ui are included.",
+    "Image generation and browser verification depend on tools available in the active Claude Code session."
+  ]
+}

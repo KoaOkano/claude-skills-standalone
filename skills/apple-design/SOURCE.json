@@ -1,0 +1,14 @@
+{
+  "catalog_entries": [
+    "apple-design"
+  ],
+  "skill_name": "apple-design",
+  "repository": "https://github.com/emilkowalski/skills",
+  "commit": "c8a79627b59d72d764d6ab6f2c87c09a48169833",
+  "original_path": "skills/apple-design",
+  "changes": [
+    "Added LICENSE.upstream copied from source repository root."
+  ],
+  "dependencies": [],
+  "compatibility_notes": []
+}
